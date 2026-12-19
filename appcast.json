@@ -6,7 +6,7 @@
             "changelog_url": "https://www.doobox.co.uk/sparkle/vane/Updates/CHANGELOG.html",
             "downloads": {
                 "update": "https://raw.githubusercontent.com/doobox/vane-updates/main/Vane-Update.zip",
-                "update_sha256": "958de1faa749be97e5839ac9482740857a067693d6bdf5a549f08f0a2f0a6e36"
+                "update_sha256": "d6dbb2f00b802c8b8f86c1283e2c63b1ea37219936a3320e61cef6d7731f0710"
             },
             "requires": {
                 "php": "8.1.0",
