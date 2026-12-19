@@ -1,0 +1,21 @@
+{
+    "channels": {
+        "stable": {
+            "version": "1.0.0",
+            "notes": "The first release of Vane: everything DooStats did, plus a read-only API for apps and safer one-click updates.",
+            "changelog_url": "https://www.doobox.co.uk/sparkle/vane/Updates/CHANGELOG.html",
+            "downloads": {
+                "update": "https://raw.githubusercontent.com/doobox/vane-updates/main/Vane-Update.zip",
+                "update_sha256": "958de1faa749be97e5839ac9482740857a067693d6bdf5a549f08f0a2f0a6e36"
+            },
+            "requires": {
+                "php": "8.1.0",
+                "extensions": [
+                    "pdo_sqlite",
+                    "zip",
+                    "curl"
+                ]
+            }
+        }
+    }
+}
